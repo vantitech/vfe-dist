@@ -1,10 +1,15 @@
 {
-  "version": "v0.2.1",
-  "vfe.js": "sha384-mmr4HfK+rtje8CRlNVxk3y6HGfx4uC3fm6vRDg4W9pggtdwNA8+S/P7sgNIUnoTz",
+  "version": "v0.3.0",
+  "vfe.js": "sha384-9o0L3TVu40fTCFiLhqaDMuO0eR6w5OU8KEPE1GLaSD8FS41+9nooSqVIRILtiXcK",
   "vfe.css": "sha384-NKtKVFmW3D7NIwe293q+XGOvFapskcWtKoJEXgaHmimuqvnsmsAOGIX1HXRVAxxo",
   "forms": [
     {
       "id": "VFE-ENQ-001",
+      "file": "v1.0.0.json",
+      "status": "published"
+    },
+    {
+      "id": "VFE-SVC-001",
       "file": "v1.0.0.json",
       "status": "published"
     }
