@@ -1,12 +1,12 @@
 {
-  "version": "v0.1.0",
+  "version": "v0.2.0",
   "vfe.js": "sha384-mmr4HfK+rtje8CRlNVxk3y6HGfx4uC3fm6vRDg4W9pggtdwNA8+S/P7sgNIUnoTz",
   "vfe.css": "sha384-MVIj96Ee2Z3ThJJLv32anUD6IN4X7vuFnVVI276BOwvwAlYoc/aHE4E1SSz/qj9y",
   "forms": [
     {
       "id": "VFE-ENQ-001",
       "file": "v1.0.0.json",
-      "status": "development"
+      "status": "published"
     }
   ]
 }
